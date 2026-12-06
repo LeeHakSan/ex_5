@@ -3984,5 +3984,45 @@
     "sourceDate": "2026-12-04",
     "fetchedAtUtc": "2026-12-05T07:38:09.791Z",
     "timezone": "Asia/Seoul"
+  },
+  {
+    "date": "2026-12-06",
+    "rate": 0.92584,
+    "unit": "EUR / 1 USD",
+    "currency": "EUR",
+    "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR",
+    "sourceDate": "2026-12-04",
+    "fetchedAtUtc": "2026-12-06T07:25:15.074Z",
+    "timezone": "Asia/Seoul"
+  },
+  {
+    "date": "2026-12-06",
+    "rate": 0.77227,
+    "unit": "GBP / 1 USD",
+    "currency": "GBP",
+    "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=GBP",
+    "sourceDate": "2026-12-04",
+    "fetchedAtUtc": "2026-12-06T07:25:15.114Z",
+    "timezone": "Asia/Seoul"
+  },
+  {
+    "date": "2026-12-06",
+    "rate": 161.05,
+    "unit": "JPY / 1 USD",
+    "currency": "JPY",
+    "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY",
+    "sourceDate": "2026-12-04",
+    "fetchedAtUtc": "2026-12-06T07:25:15.096Z",
+    "timezone": "Asia/Seoul"
+  },
+  {
+    "date": "2026-12-06",
+    "rate": 1319.85,
+    "unit": "KRW / 1 USD",
+    "currency": "KRW",
+    "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+    "sourceDate": "2026-12-04",
+    "fetchedAtUtc": "2026-12-06T07:25:15.045Z",
+    "timezone": "Asia/Seoul"
   }
 ]
